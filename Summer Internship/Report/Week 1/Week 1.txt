@@ -1,0 +1,4 @@
+Week 1:
+
+Started the Project by creating a simple design, added JWT Token.
+Created Database and Template Files that are connected with the main file (app.py).

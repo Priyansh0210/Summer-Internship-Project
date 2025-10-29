@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='register.css') }}">
+</head>
+<body>
+    <div class="register-container">
+        <h1>Register</h1>
+
+        <form method="post">
+            <label for="email">Enter Your Email</label>
+            <input type="email" name="email" id="email" required>
+
+            <label for="password">Enter Your Password</label>
+            <input type="password" name="password" id="password" required>
+
+            <label for="role">Select User Type</label>
+            <select name="role" id="role" required>
+                <option value="student">Student</option>
+                <option value="teacher">Teacher</option>
+            </select>
+    
+            <div>
+                Complete Profile: 
+                <input type="checkbox" name="checkbox" id="checkbox" value="True">
+            </div>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+
+        <div class="links">
+            <a class="login" href="{{ url_for('login') }}">Already Registered?</a>            
+        </div>
+    </div>
+</body>
+</html>

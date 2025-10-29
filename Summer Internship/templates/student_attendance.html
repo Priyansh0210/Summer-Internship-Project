@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Attendance Report: </h2>
+
+    <form action="{{ url_for('show_student_attendance') }}" method="get" target="_blank">
+        <label for="subject">Subject</label>
+        <input type="text" name="subject" id="subject"><br>
+
+        <label for="date">Date</label>
+        <input type="date" name="date" id="date"><br>
+
+        <input type="submit" value="View Attendance"> <input type="reset" value="Reset">
+    </form>
+</body>
+</html>

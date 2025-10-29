@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='teacher_dashboard.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Teacher Dashboard: Manage & Evaluate Students</h1>
+    </header>
+
+    <nav>
+        <a href="/complete-profile">Complete Profile</a>
+        <a href="/display-information">View Profile</a>
+        <a href="/view-teacher-attendance">Record Attendance</a>
+        <a href="/record-grades">Record Grades</a>
+        <a href="/enter-date">View Grade Reports</a>
+        <a href="/show-teacher-attendance">View Attendance</a>
+        <a href="/logout">Log Out</a>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h3>📝 Attendance</h3>
+            <p>Record and review daily attendance for your assigned class.</p>
+            <a href="/view-teacher-attendance">Record Attendance</a><br>
+            <a href="/show-teacher-attendance">View Attendance</a>
+        </div>
+
+        <div class="card">
+            <h3>📊 Gradebook</h3>
+            <p>Enter student grades and track their academic performance.</p>
+            <a href="/record-grades">Record Grades</a><br>
+            <a href="/enter-date">View Reports</a>
+        </div>
+
+        <div class="card">
+            <h3>👤 Your Profile</h3>
+            <p>Update your information or review your current profile details.</p>
+            <a href="/complete-profile">Edit Profile</a><br>
+            <a href="/display-information">View Profile</a>
+        </div>
+
+        <div class="card">
+            <h3>🚪 Log Out</h3>
+            <p>Exit the dashboard and end your session securely.</p>
+            <a href="/logout">Log Out</a>
+        </div>
+    </div>
+</body>
+</html>

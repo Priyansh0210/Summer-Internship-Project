@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #444;
+            color: white;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 10px 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to the Student Registration System</h1>
+    </header>
+
+    <nav>
+        <a href="/complete-profile">Complete Profile</a>
+        <a href="/record-attendance">Record Attendance</a>
+        <a href="/view-attendance">View Attendance</a>
+        <a href="/record-marks">Record Marks</a>
+        <a href="/view-marks">View Marks</a>
+        <a href="/logout">Logout</a>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h3>Profile Status</h3>
+            <p>Your profile is <strong>Incomplete</strong>. <a href="/complete-profile">Click here</a> to complete it.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Attendance</h3>
+            <p>Record today's attendance or view attendance history.</p>
+            <a href="/record-attendance">Record Attendance</a> |
+            <a href="/view-attendance">View Attendance</a>
+        </div>
+
+        <div class="card">
+            <h3>Marks</h3>
+            <p>Enter marks for students or check performance.</p>
+            <a href="/record-marks">Record Marks</a> |
+            <a href="/view-marks">View Marks</a>
+        </div>
+
+        <div class="card">
+            <h3>Statistics</h3>
+            <p>Total Students: 120<br>Average Attendance: 87%<br>Top Performer: Priya Sharma</p>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='student_dashboard.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to the Student Registration System</h1>
+    </header>
+
+    <nav>
+        <a href="/complete-profile">Complete Profile</a>
+        <a href="/display-information">View Profile</a>
+        <a href="/view-student-attendance">Attendance Report</a>
+        <a href="/enter-date">Grade Sheet</a>
+        <a href="/logout">Log Out</a>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h3>📋 Your Profile</h3>
+            <p>Complete or update your personal and academic details.</p>
+            <a href="/complete-profile">Complete Profile</a><br>
+            <a href="/display-information">View Profile</a>
+        </div>
+
+        <div class="card">
+            <h3>📆 Attendance</h3>
+            <p>View your subject-wise attendance history and report.</p>
+            <a href="/view-student-attendance">Check Attendance</a>
+        </div>
+
+        <div class="card">
+            <h3>📊 Grades</h3>
+            <p>Review your marks and academic performance.</p>
+            <a href="/enter-date">View Grade Sheet</a>
+        </div>
+
+        <div class="card">
+            <h3>🚪 Logout</h3>
+            <p>Securely exit your session and return to the login page.</p>
+            <a href="/logout">Log Out</a>
+        </div>
+    </div>
+
+</body>
+</html>

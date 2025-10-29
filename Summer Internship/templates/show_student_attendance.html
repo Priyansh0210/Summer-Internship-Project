@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Report</title>
+
+    <style>
+        h2 {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 32px;
+        }
+
+        div {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 18px;
+            display: flex;
+            justify-content: right;
+            margin-top: 5px;
+            position: relative;
+            bottom: 50px;
+        }
+
+        hr {
+            position: relative;
+            bottom: 35px;
+            border: 2px solid black;
+            width: 100%;
+        }
+
+        table, tr, td, th {
+            border-collapse: collapse;
+            padding: 5px;
+            width: 570px;
+            height: 50px;
+            text-align: center;
+            font-size: 17px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Attendance Report:</h2><br>
+    <hr>
+
+    {% if records | length > 0 %}
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Roll Number</th>
+                <th>Name</th>
+                <th>Date</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in records %}
+            <tr>
+                <td>{{ row[0] }}</td>
+                <td>{{ row[1] }}</td>
+                <td>{{ row[3] }}</td>
+                <td>{{ row[4] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p>No attendance records found.</p>
+    {% endif %}
+</body>
+</html>
